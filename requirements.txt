@@ -4,3 +4,4 @@ ollama
 langchain_ollama
 langchain-community
 python-dotenv   
+langchain-openai

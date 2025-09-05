@@ -2,6 +2,7 @@ import streamlit as st
 import os
 
 from utils.explainer_agent import generate_explanations
+from langchain_openai import ChatOpenAI
 
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 
