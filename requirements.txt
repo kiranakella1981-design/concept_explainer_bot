@@ -3,3 +3,5 @@ langchain
 ollama 
 langchain_ollama
 langchain-community
+langchain-opanai
+python-dotenv   
